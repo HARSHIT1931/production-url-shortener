@@ -113,6 +113,9 @@ dist
 # Serverless directories
 .serverless/
 
+# Serverless directories
+.understand.md/
+
 # FuseBox cache
 .fusebox/
 
